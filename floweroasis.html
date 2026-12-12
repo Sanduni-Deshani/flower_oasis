@@ -1,0 +1,1175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flower Oasis | Handmade with Love</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --purple: #9879c5;
+    --dark: #60447f;
+    --light: #f0eaff;
+    --pink: #f9e5f2;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fcfaff;
+    color: #49365e;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255,255,255,.95);
+    backdrop-filter: blur(12px);
+    padding: 16px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    box-shadow: 0 3px 20px #b9a5d322;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    color: var(--dark);
+}
+
+nav a {
+    text-decoration: none;
+    color: #654c7e;
+    margin-left: 20px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #d18abb;
+}
+
+.cart {
+    background: var(--light);
+    border: none;
+    padding: 12px 18px;
+    border-radius: 25px;
+    color: var(--dark);
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    min-height: 590px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 20px;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(135deg,#f0eaff,#fff0f8,#f7efff);
+}
+
+.hero-content {
+    max-width: 750px;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display',serif;
+    font-size: clamp(42px,7vw,75px);
+    color: #654780;
+    animation: appear 1.3s ease;
+}
+
+.hero p {
+    font-size: 18px;
+    margin: 20px 0 30px;
+    color: #806b91;
+    line-height: 1.8;
+}
+
+.main-btn {
+    display: inline-block;
+    background: var(--purple);
+    color: white;
+    padding: 15px 30px;
+    border-radius: 35px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: .3s;
+}
+
+.main-btn:hover {
+    transform: translateY(-5px);
+    background: var(--dark);
+}
+
+.hero-flower {
+    position: absolute;
+    font-size: 55px;
+    opacity: .55;
+    animation: float 5s ease-in-out infinite;
+}
+
+.f1 {top:12%;left:9%}
+.f2 {top:20%;right:10%;animation-delay:1s}
+.f3 {bottom:12%;left:16%;animation-delay:2s}
+.f4 {bottom:15%;right:15%;animation-delay:1.5s}
+
+@keyframes float {
+    0%,100% {transform:translateY(0) rotate(-8deg)}
+    50% {transform:translateY(-25px) rotate(12deg)}
+}
+
+@keyframes appear {
+    from {opacity:0;transform:translateY(25px)}
+    to {opacity:1;transform:translateY(0)}
+}
+
+/* SECTIONS */
+section {
+    padding: 75px 8%;
+}
+
+.section-title {
+    font-family: 'Playfair Display',serif;
+    text-align: center;
+    font-size: 40px;
+    color: var(--dark);
+    margin-bottom: 12px;
+}
+
+.section-subtitle {
+    text-align: center;
+    color: #947fa7;
+    margin-bottom: 35px;
+}
+
+/* SEARCH */
+.search-box {
+    display: block;
+    margin: 0 auto 35px;
+    max-width: 420px;
+    width: 100%;
+    padding: 14px 20px;
+    border: 1px solid #dfd1ef;
+    border-radius: 30px;
+    outline: none;
+    font-size: 15px;
+}
+
+/* PRODUCTS */
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(230px,1fr));
+    gap: 28px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 22px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 8px 30px #9274ad18;
+    transition: .4s;
+    border: 1px solid #f0e7fa;
+}
+
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 18px 35px #9274ad35;
+}
+
+.product-picture {
+    height: 260px;
+    border-radius: 17px;
+    overflow: hidden;
+    background: #f4eaff;
+}
+
+.product-picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: .5s;
+}
+
+.product-card:hover img {
+    transform: scale(1.08);
+}
+
+.product-card h3 {
+    margin: 17px 0 8px;
+    color: var(--dark);
+}
+
+.product-card p {
+    color: #947fa7;
+    font-size: 14px;
+}
+
+.price {
+    color: #7952a2 !important;
+    font-weight: bold;
+    font-size: 18px !important;
+    margin-top: 10px;
+}
+
+.product-card button {
+    margin-top: 16px;
+    padding: 12px 23px;
+    background: var(--light);
+    color: var(--dark);
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.product-card button:hover {
+    background: var(--purple);
+    color: white;
+}
+
+/* ABOUT */
+.about {
+    background: linear-gradient(120deg,#f1eaff,#fff0f8);
+    border-radius: 35px;
+    text-align: center;
+    line-height: 1.9;
+    padding: 40px 25px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: 18px auto;
+    color: #756184;
+}
+
+/* CUSTOM */
+.custom {
+    text-align: center;
+    background: white;
+    border: 2px dashed #d7c2ed;
+    border-radius: 30px;
+    padding: 45px 20px;
+}
+
+.custom p {
+    margin: 15px 0 25px;
+    color: #8c779e;
+}
+
+/* CART MODAL */
+.cart-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(40,20,50,.55);
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+.cart-overlay.active {
+    display: flex;
+}
+
+.cart-box {
+    background: white;
+    width: 100%;
+    max-width: 550px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 25px;
+    padding: 28px;
+    box-shadow: 0 15px 50px #0003;
+    animation: appear .3s ease;
+}
+
+.cart-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.cart-heading h2 {
+    font-family: 'Playfair Display',serif;
+    color: var(--dark);
+}
+
+.close-cart {
+    border: none;
+    background: var(--light);
+    color: var(--dark);
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee5f5;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-info h4 {
+    color: var(--dark);
+    font-size: 15px;
+}
+
+.cart-item-info p {
+    color: #947fa7;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.quantity {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.quantity button {
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 50%;
+    background: var(--light);
+    color: var(--dark);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.remove-btn {
+    border: none;
+    background: none;
+    color: #d36a91;
+    cursor: pointer;
+    font-size: 19px;
+    padding: 5px;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    padding: 22px 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: var(--dark);
+}
+
+.cart-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.checkout-btn {
+    width: 100%;
+    background: #25a75a;
+    color: white;
+    border: none;
+    padding: 16px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.checkout-btn:hover {
+    background: #168345;
+    transform: translateY(-2px);
+}
+
+.clear-btn {
+    background: #f8eefa;
+    color: #9a6caa;
+    border: none;
+    padding: 12px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 35px 10px;
+    color: #947fa7;
+    line-height: 2;
+    font-size: 16px;
+}
+
+/* TOAST */
+.toast {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translate(-50%,100px);
+    background: #60447f;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 30px;
+    z-index: 3000;
+    transition: .4s;
+    text-align: center;
+    width: max-content;
+    max-width: 90%;
+}
+
+.toast.show {
+    transform: translate(-50%,0);
+}
+
+/* FOOTER */
+footer {
+    background: #60447f;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+    line-height: 2.2;
+}
+
+footer a {
+    color: #f7dff5;
+    text-decoration: none;
+}
+
+.social {
+    font-size: 25px;
+    margin: 15px;
+    display: inline-block;
+    transition: .3s;
+}
+
+.social:hover {
+    transform: translateY(-5px) scale(1.15);
+}
+
+/* FALLING FLOWERS */
+.falling-flower {
+    position: fixed;
+    top: -40px;
+    z-index: 2000;
+    pointer-events: none;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        transform: translateY(110vh) rotate(700deg);
+        opacity: 0;
+    }
+}
+
+/* MOBILE */
+@media(max-width:700px) {
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav {
+        text-align: center;
+        width: 100%;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 520px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+
+    .product-picture {
+        height: 240px;
+    }
+
+    .cart-box {
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🌸 Flower Oasis</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#about">Our Story</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="cart" onclick="showCart()">
+        🛍️ Cart (<span id="cartCount">0</span>)
+    </button>
+</header>
+
+<!-- HOME -->
+<div class="hero" id="home">
+
+    <span class="hero-flower f1">🌸</span>
+    <span class="hero-flower f2">🌷</span>
+    <span class="hero-flower f3">🌼</span>
+    <span class="hero-flower f4">🦋</span>
+
+    <div class="hero-content">
+        <h1>Flowers That Last Forever</h1>
+
+        <p>
+            Handmade pipe-cleaner flowers, created with love,
+            based on Ceylon. Every flower carries a little happiness. 💜
+        </p>
+
+        <a href="#shop" class="main-btn">Explore Our Flowers 🌷</a>
+    </div>
+</div>
+
+<!-- SHOP -->
+<section id="shop">
+
+    <h2 class="section-title">Our Little Flower Garden</h2>
+
+    <p class="section-subtitle">
+        Every creation is handmade with love and creativity.
+    </p>
+
+    <input
+        type="text"
+        class="search-box"
+        id="search"
+        placeholder="🔍 Find your favourite flower..."
+        oninput="searchFlowers()"
+    >
+
+    <div class="products" id="productList">
+
+        <div class="product-card" data-name="rose bouquet rose">
+            <div class="product-picture">
+                <img src="rose.jpg.jpg" alt="Rose Bouquet">
+            </div>
+            <h3>Pinky Vinky Bouquet</h3>
+            <p>Beautiful handmade roses.</p>
+            <p class="price">Rs. 1,500</p>
+            <button onclick="addCart('rose')">Add to Cart 💜</button>
+        </div>
+
+        <div class="product-card" data-name="blue flowers blue collection">
+            <div class="product-picture">
+                <img src="blue.jpg.jpg" alt="Blue Flowers">
+            </div>
+            <h3>Blue Flower  Bouquet</h3>
+            <p>Beautiful everlasting blue flowers.</p>
+            <p class="price">Rs. 1,800</p>
+            <button onclick="addCart('blue')">Add to Cart 💜</button>
+        </div>
+
+        <div class="product-card" data-name="red flowers red collection">
+            <div class="product-picture">
+                <img src="red.jpg.jpg" alt="Red Flowers">
+            </div>
+            <h3>Red Vine Bouquet</h3>
+            <p>A little love in every flower.</p>
+            <p class="price">Rs. 1,500</p>
+            <button onclick="addCart('red')">Add to Cart 💜</button>
+        </div>
+
+        <div class="product-card" data-name="purple flowers purple collection">
+            <div class="product-picture">
+                <img src="purple.jpg.jpg" alt="Purple Flowers">
+            </div>
+            <h3>Purple Flower Bouquet </h3>
+            <p>Elegant handmade floral creations.</p>
+            <p class="price">Rs. 2,000</p>
+            <button onclick="addCart('purple')">Add to Cart 💜</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- CUSTOM ORDER -->
+<section>
+    <div class="custom">
+        <h2 class="section-title">Dream It. We'll Create It. 🌸</h2>
+
+        <p>
+            Have a special flower, colour or bouquet in mind?
+            Let us create something especially for you!
+        </p>
+
+        <a class="main-btn"
+           href="https://wa.me/94717986852?text=Hello!%20I%20would%20like%20to%20customise%20a%20flower%20order."
+           target="_blank">
+           Customise My Flowers 💌
+        </a>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="about">
+
+        <h2 class="section-title">Our Story 🌸</h2>
+
+        <p>
+            Welcome to our little world of handmade flowers!
+            Inspired by the beauty and charm of Ceylon, we create
+            unique flowers using colourful pipe cleaners, turning
+            simple materials into little pieces of happiness.
+        </p>
+
+        <p>
+            From beautiful individual flowers to thoughtfully
+            arranged bouquets and handmade decorative vases,
+            every creation is made with love, patience and creativity.
+        </p>
+
+        <p>
+            This little business is a dream built alongside my
+            journey as an undergraduate at the University of Ruhuna.
+            With the encouragement and support of my nephew,
+            I decided to turn my creativity into something special
+            that I could share with others.
+        </p>
+
+        <p>
+            We believe every flower tells a story, and every
+            special moment deserves something beautiful.
+        </p>
+
+        <p>
+            Handmade with love, inspired by Ceylon,
+            and created just for you. 💜
+        </p>
+    </div>
+</section>
+
+
+<!-- CONTACT -->
+<footer id="contact">
+
+    <h2 style="font-family:'Playfair Display',serif;">
+        Let's Share Some Flower Happiness 🌷
+    </h2>
+
+    <p>📍 Gampaha District | Islandwide Delivery 🇱🇰</p>
+    <p>💐 Custom Bouquets & Handmade Vases</p>
+
+    <div class="social-links">
+
+        <!-- INSTAGRAM -->
+        <a class="social instagram"
+           href="https://www.instagram.com/flowe_roasis_/"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Visit Instagram">
+
+            <svg viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2"
+                 width="25" height="25">
+                <rect x="3" y="3" width="18" height="18"
+                      rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="18" cy="6" r="1" fill="currentColor"/>
+            </svg>
+
+            <span>Instagram</span>
+        </a>
+
+        <!-- WHATSAPP -->
+        <a class="social whatsapp"
+           href="https://wa.me/94717986852"
+           target="_blank"
+           rel="noopener noreferrer"
+           aria-label="Chat on WhatsApp">
+
+            <svg viewBox="0 0 24 24" fill="currentColor"
+                 width="25" height="25">
+                <path d="M20.5 3.5A11.8 11.8 0 0 0 12.1 0
+                C5.6 0 .3 5.3.3 11.8c0 2.1.6 4.1 1.6 5.9
+                L.2 24l6.5-1.7a11.8 11.8 0 0 0 5.4 1.3
+                c6.5 0 11.8-5.3 11.8-11.8 0-3.1-1.2-6-3.4-8.3z
+                M12.1 21.6c-1.7 0-3.4-.5-4.8-1.3l-.4-.2-3.9 1
+                1-3.8-.3-.4a9.7 9.7 0 1 1 8.4 4.7z"/>
+                <path d="M17.4 14.6c-.3-.2-1.7-.8-2-.9
+                -.3-.1-.5-.2-.7.2-.2.3-.8.9-.9 1.1
+                -.2.2-.3.2-.6.1-.3-.2-1.2-.4-2.3-1.4
+                -.8-.7-1.4-1.6-1.5-1.9-.2-.3 0-.4.1-.6
+                .1-.1.3-.3.4-.5.2-.2.2-.3.3-.5
+                .1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.1
+                -.2-.5-.5-.4-.7-.4h-.6c-.2 0-.5.1-.8.4
+                -.3.3-1 1-1 2.4s1 2.8 1.2 3
+                c.1.2 2 3.1 4.9 4.3.7.3 1.2.5 1.6.6
+                .7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4
+                .2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/>
+            </svg>
+
+            <span>WhatsApp</span>
+        </a>
+
+    </div>
+
+    <p>Instagram: @flowe_roasis_</p>
+    <p>WhatsApp: 0717986852</p>
+
+    <p>Handmade with love, inspired by Ceylon 💜</p>
+    <p>© 2026 Flowe Roasis. All rights reserved.</p>
+
+</footer>
+
+
+<!-- SHOPPING CART POPUP -->
+<div class="cart-overlay" id="cartOverlay"
+     onclick="closeCartOutside(event)">
+
+    <div class="cart-box">
+
+        <div class="cart-heading">
+            <h2>🛍️ My Flower Basket</h2>
+
+            <button class="close-cart"
+                    onclick="closeCart()">×</button>
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div id="cartSummary" style="display:none">
+
+            <div class="cart-total">
+                <span>Total Amount</span>
+                <span id="cartTotal">Rs. 0</span>
+            </div>
+
+            <div class="cart-actions">
+
+                <button class="checkout-btn"
+                        onclick="checkout()">
+                    Proceed to Checkout via WhatsApp 💚
+                </button>
+
+                <button class="clear-btn"
+                        onclick="clearCart()">
+                    Empty My Basket 🗑️
+                </button>
+
+            </div>
+
+            <p style="text-align:center;color:#947fa7;font-size:12px;margin-top:15px;">
+                Delivery charges, if applicable, will be confirmed separately.
+            </p>
+        </div>
+
+    </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast">
+    Added to your flower basket! 🌸
+</div>
+
+<script>
+
+// PRODUCT DETAILS AND PRICES
+
+const products = {
+    rose: {
+        name: "Rose Bouquet",
+        price: 1500
+    },
+
+    blue: {
+        name: "Blue Flower Collection",
+        price: 1800
+    },
+
+    red: {
+        name: "Red Flower Collection",
+        price: 1500
+    },
+
+    purple: {
+        name: "Purple Flower Collection",
+        price: 2000
+    }
+};
+
+// SHOPPING CART
+
+let cart = {};
+
+// ADD TO CART
+
+function addCart(id) {
+
+    if (cart[id]) {
+        cart[id].quantity++;
+    } else {
+        cart[id] = {
+            ...products[id],
+            quantity: 1
+        };
+    }
+
+    updateCart();
+
+    showToast(products[id].name + " added! 🌸");
+}
+
+// INCREASE QUANTITY
+
+function increaseQuantity(id) {
+    cart[id].quantity++;
+    updateCart();
+}
+
+// DECREASE QUANTITY
+
+function decreaseQuantity(id) {
+
+    cart[id].quantity--;
+
+    if (cart[id].quantity <= 0) {
+        delete cart[id];
+    }
+
+    updateCart();
+}
+
+// REMOVE PRODUCT
+
+function removeItem(id) {
+    delete cart[id];
+    updateCart();
+
+    showToast("Flower removed from basket!");
+}
+
+// CALCULATE TOTAL
+
+function calculateTotal() {
+
+    let total = 0;
+
+    Object.values(cart).forEach(item => {
+        total += item.price * item.quantity;
+    });
+
+    return total;
+}
+
+// FORMAT PRICE
+
+function formatPrice(amount) {
+    return "Rs. " + amount.toLocaleString("en-LK");
+}
+
+// UPDATE CART
+
+function updateCart() {
+
+    let count = 0;
+
+    Object.values(cart).forEach(item => {
+        count += item.quantity;
+    });
+
+    document.getElementById("cartCount").textContent = count;
+
+    let cartItems = document.getElementById("cartItems");
+    let summary = document.getElementById("cartSummary");
+
+    cartItems.innerHTML = "";
+
+    if (count === 0) {
+
+        cartItems.innerHTML = `
+            <div class="empty-cart">
+                <div style="font-size:60px;">💐</div>
+                <h3>Your basket is empty!</h3>
+                <p>Let's fill it with beautiful flowers. 💜</p>
+            </div>
+        `;
+
+        summary.style.display = "none";
+
+        return;
+    }
+
+    summary.style.display = "block";
+
+    Object.keys(cart).forEach(id => {
+
+        let item = cart[id];
+
+        let itemTotal = item.price * item.quantity;
+
+        cartItems.innerHTML += `
+
+            <div class="cart-item">
+
+                <div class="cart-item-info">
+
+                    <h4>${item.name}</h4>
+
+                    <p>${formatPrice(item.price)} each</p>
+
+                    <p style="font-weight:bold;color:#60447f;">
+                        ${formatPrice(itemTotal)}
+                    </p>
+
+                </div>
+
+                <div class="quantity">
+
+                    <button onclick="decreaseQuantity('${id}')">
+                        −
+                    </button>
+
+                    <strong>${item.quantity}</strong>
+
+                    <button onclick="increaseQuantity('${id}')">
+                        +
+                    </button>
+
+                </div>
+
+                <button class="remove-btn"
+                        onclick="removeItem('${id}')"
+                        title="Remove item">
+                    🗑️
+                </button>
+
+            </div>
+
+        `;
+    });
+
+    document.getElementById("cartTotal").textContent =
+        formatPrice(calculateTotal());
+}
+
+// SHOW CART
+
+function showCart() {
+
+    updateCart();
+
+    document.getElementById("cartOverlay")
+        .classList.add("active");
+
+    document.body.style.overflow = "hidden";
+}
+
+// CLOSE CART
+
+function closeCart() {
+
+    document.getElementById("cartOverlay")
+        .classList.remove("active");
+
+    document.body.style.overflow = "";
+}
+
+// CLOSE BY CLICKING OUTSIDE
+
+function closeCartOutside(event) {
+
+    if (event.target.id === "cartOverlay") {
+        closeCart();
+    }
+}
+
+// CLEAR CART
+
+function clearCart() {
+
+    if (Object.keys(cart).length === 0) return;
+
+    if (confirm("Are you sure you want to empty your basket?")) {
+
+        cart = {};
+
+        updateCart();
+
+        showToast("Your basket is now empty! 🌷");
+    }
+}
+
+// WHATSAPP CHECKOUT
+
+function checkout() {
+
+    if (Object.keys(cart).length === 0) {
+        alert("Please add flowers to your basket first!");
+        return;
+    }
+
+    let message = "🌸 *FLOWE ROASIS - FLOWER ORDER* 🌸\n\n";
+
+    message += "Hello! I would like to place an order.\n\n";
+
+    message += "*My Selected Flowers:*\n\n";
+
+    Object.values(cart).forEach((item, index) => {
+
+        message += `${index + 1}. ${item.name}\n`;
+
+        message += `   Quantity: ${item.quantity}\n`;
+
+        message += `   Price: ${formatPrice(item.price)} each\n`;
+
+        message += `   Subtotal: ${formatPrice(item.price * item.quantity)}\n\n`;
+    });
+
+    message += "--------------------------\n";
+
+    message += `*TOTAL: ${formatPrice(calculateTotal())}*\n`;
+
+    message += "--------------------------\n\n";
+
+    message += "Please confirm my order and delivery details. 💜";
+
+    const whatsappURL =
+        "https://wa.me/94717986852?text=" +
+        encodeURIComponent(message);
+
+    window.open(whatsappURL, "_blank");
+}
+
+// SEARCH FLOWERS
+
+function searchFlowers() {
+
+    let value = document.getElementById("search")
+        .value.toLowerCase();
+
+    document.querySelectorAll(".product-card")
+        .forEach(card => {
+
+            let name = card.dataset.name;
+
+            card.style.display =
+                name.includes(value) ? "block" : "none";
+        });
+}
+
+// TOAST MESSAGE
+
+function showToast(message) {
+
+    let toast = document.getElementById("toast");
+
+    toast.textContent = message;
+
+    toast.classList.add("show");
+
+    setTimeout(() => {
+        toast.classList.remove("show");
+    }, 2500);
+}
+
+// FLOWER SHOWER
+
+function flowerShower() {
+
+    const flowers = ["🌸","🌷","🌼","🌺","💮","🍃"];
+
+    for (let i = 0; i < 35; i++) {
+
+        let flower = document.createElement("div");
+
+        flower.className = "falling-flower";
+
+        flower.textContent =
+            flowers[Math.floor(Math.random() * flowers.length)];
+
+        flower.style.left = Math.random() * 100 + "vw";
+
+        flower.style.fontSize =
+            (18 + Math.random() * 20) + "px";
+
+        flower.style.animationDuration =
+            (4 + Math.random() * 5) + "s";
+
+        document.body.appendChild(flower);
+
+        flower.addEventListener("animationend", () => {
+            flower.remove();
+        });
+    }
+}
+
+// HOME FLOWER SHOWER
+
+document.querySelector('a[href="#home"]')
+    .addEventListener("click", flowerShower);
+
+// AUTOMATIC FLOWERS EVERY 5 MINUTES
+
+setInterval(flowerShower, 5 * 60 * 1000);
+
+// WELCOME FLOWER SHOWER
+
+window.addEventListener("load", () => {
+    setTimeout(flowerShower, 1200);
+});
+
+// CLOSE CART WITH ESCAPE KEY
+
+document.addEventListener("keydown", event => {
+
+    if (event.key === "Escape") {
+        closeCart();
+    }
+});
+
+</script>
+
+</body>
+</html>
